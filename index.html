@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0b0c">
+  <meta name="description" content="Roxer — encontre ofertas e produtos em um catálogo simples, rápido e seguro.">
+  <title>Roxer — encontre o que procura</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/src/styles.css">
+</head>
+<body>
+  <div class="announcement"><span class="status-dot"></span> ROXER MARKET <span class="announcement-divider">/</span> ofertas selecionadas, sem complicação</div>
+  <header class="site-header">
+    <a class="brand" href="#/" aria-label="Roxer início"><span class="brand-mark">R</span><span>ROXER<span class="brand-period">.</span></span></a>
+    <div class="header-search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7.2"></circle><path d="m16.5 16.5 4 4"></path></svg><input id="search-input" type="search" placeholder="Buscar anúncios..." autocomplete="off" aria-label="Buscar anúncios"><kbd>⌘ K</kbd></div>
+    <nav class="header-actions" aria-label="Navegação principal">
+      <a class="header-link" href="#/">Explorar</a>
+      <button class="button button-ghost" id="account-button">Entrar <span class="button-arrow">↗</span></button>
+      <a class="button button-yellow" href="#/admin" id="admin-link" hidden>Admin <span>↗</span></a>
+    </nav>
+    <button id="mobile-menu" class="mobile-menu" aria-label="Abrir menu">☰</button>
+  </header>
+  <main id="app" aria-live="polite">
+    <div class="loading-state"><div class="spinner"></div><span>Preparando o Roxer...</span></div>
+  </main>
+  <footer class="site-footer">
+    <div class="footer-top"><a class="brand" href="#/"><span class="brand-mark">R</span><span>ROXER<span class="brand-period">.</span></span></a><p>Encontre. Compare. Resolva.</p></div>
+    <div class="footer-bottom"><span>© <span id="year"></span> Roxer. Todos os direitos reservados.</span><div><a href="#/privacidade">Privacidade</a><a href="#/termos">Termos</a><span class="secure-note"><span class="status-dot"></span> Proteção por padrão</span></div></div>
+  </footer>
+  <div id="toast-region" class="toast-region" aria-live="polite" aria-atomic="true"></div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
